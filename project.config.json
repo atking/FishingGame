@@ -1,0 +1,13 @@
+{
+  "appid": "请替换为开发者平台分配的 AppID",
+  "projectname": "湖畔垂钓",
+  "description": "湖畔垂钓 · Lakeside Angler（抖音小游戏 1:1 复刻版）",
+  "compileType": "game",
+  "libVersion": "latest",
+  "setting": {
+    "es6": true,
+    "minified": false,
+    "urlCheck": false,
+    "autoAudits": false
+  }
+}
